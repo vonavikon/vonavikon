@@ -1,7 +1,7 @@
 # Hi, I'm Konstantin 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-theconstanta-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theconstanta/)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F60_clean-brightgreen?style=flat-square)](https://www.virustotal.com/gui/file/15774e8e906fbc684ec1cca4cf3dd27f65ae64199813344f1a9d1eddb1f36c4f)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F61_clean-brightgreen?style=flat-square)](https://www.virustotal.com/gui/file/2a452e3fbcc2fa108021b07f49e1c5b5ddd7f5abdb19823ad891f6caf1bc6e8e)
 
 I am IT Enthusiast. I am seeking knowledge and wisdom to bring the world closer to the Noon of the 22nd century.
 
